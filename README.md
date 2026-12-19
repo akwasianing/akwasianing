@@ -1,64 +1,76 @@
+# Obed Akwasi Aning
 
-# Hi, I'm Obed Akwasi Aning
-
-**Data Scientist | Healthcare & Biomedical Analytics | Machine Learning & Applied AI**
+**Ph.D.-Trained Biomedical Scientist | Data Science Professional | Machine Learning | Applied AI | Data Analytics**
 
 ## About Me
 
-I build data analytics, machine learning, and applied AI solutions for business operations, healthcare, and biomedical research. My work includes SQL-based analysis, data cleaning and validation, interactive dashboards, predictive modeling, and decision-support applications using Python, SQL, PySpark, Power BI, and Tableau.
+I am a Ph.D.-trained biomedical scientist and data science professional with over 10 years of research experience and an M.S. in Data Science and Analytics from the University of Missouri–Kansas City.
 
-I'm particularly interested in turning complex datasets into reliable insights that support business decisions, improve operational efficiency, and address healthcare challenges. My projects emphasize reproducibility, clear documentation, and practical applications of data science.
+My work combines scientific research, statistical analysis, machine learning and applied AI to solve complex problems across biomedical research, healthcare and business operations. I develop predictive models, analytical pipelines, interactive dashboards and decision-support applications using Python, SQL, R, PySpark, Power BI and Tableau.
+
+My background in molecular and cellular biology, cancer research and quantitative imaging provides a strong foundation in experimental design, analytical thinking and complex problem-solving.
+
+I am particularly interested in developing reliable, reproducible and practical data-driven solutions that advance scientific discovery, support informed decision-making and improve operational efficiency.
+
+## Education & Professional Background
+
+| Qualification | Institution | Year |
+| --- | --- | --- |
+| Ph.D. in Biochemistry | National University of Singapore | 2018 |
+| M.S. in Data Science and Analytics | University of Missouri–Kansas City | 2026 |
+| M.Sc. in Clinical Microbiology | University of Nottingham | 2013 |
+| B.Sc. in Medical Laboratory Technology | University of Cape Coast | 2011 |
+
+International research experience spans **Chalmers University of Technology** (Sweden), **Virginia Commonwealth University** (USA), **A*STAR** and the **National University of Singapore** (Singapore), including postdoctoral research and multidisciplinary collaboration.
 
 ## Featured Projects
 
-### [HeartTrialTwin](https://github.com/akwasianing/HeartTrialTwin)
+### General Data Science and Machine Learning
 
-An experimental research prototype for classifying heart-failure clinical-trial discontinuation. It combines PostgreSQL data extraction, temporal validation, structured features and eligibility-text TF-IDF, a frozen logistic-regression model, integrity checks, transparent contributions, and a Streamlit human-review workflow.
+- **[Human-AI Co-Designed Job Search](https://github.com/akwasianing/CS5588-Challenge1-Human-AI-Job-Search)** — Explainable matching with BM25 and Sentence Transformer retrieval, coverage-aware scoring, eligibility checks and human review in Streamlit; includes tests and saved evaluation outputs.
 
-### [Hypertension Alert System for Pregnancy](https://github.com/akwasianing/hypertension-alert-pregnancy)
+- **[Student Performance Analytics](https://github.com/akwasianing/student_performance_project-)** — Python/Pandas analysis of educational data using descriptive statistics, ANOVA and Seaborn visualizations to explore score distributions and group differences.
 
-A collaborative clinical workflow-support prototype developed for Hack-A-Roo 2026. Built with Python and Streamlit, it combines rule-based severe-hypertension episode tracking, reassessment reminders, escalation, unit and bedside dashboards, and draft EMR documentation. I developed synthetic patient scenarios, contributed to the coupled workflow simulation, and evaluated baseline versus alert-supported workflows using matched-patient comparisons and sensitivity analysis. The evaluation uses synthetic data and assumed workflow improvements; the system is not intended for clinical use.
+### Business Intelligence and Data Analytics
 
-### [Clinical Decision Support RAG for Type 2 Diabetes](https://github.com/akwasianing/clinical-decision-support-rag-diabetes)
+- **[Used-Car Data Analytics](https://github.com/akwasianing/train_project)** — Pandas workflows for missing-data handling, feature engineering and city-level price and inventory summaries, with cleaned data and exported analytical tables.
 
-A notebook-based RAG system that retrieves from selected ADA guideline sections and generates source-grounded answers. The project demonstrates ChromaDB vector search, Sentence Transformers, cross-encoder reranking, Qwen models, LangChain text splitting, and quantitative retrieval and citation evaluation.
+- **[Readmission Data & Quality Dashboard](https://github.com/akwasianing/redcap-hospital-readmission-tracker)** — Streamlit dashboards, service-line comparisons and a REDCap-compatible data dictionary demonstrate operational reporting and data-quality analysis using synthetic records.
 
-### [PubMedQA LoRA Biomedical Classifier](https://github.com/akwasianing/pubmedqa-lora-biomedical-classifier)
+### Applied AI and Healthcare Analytics
 
-A three-class biomedical question-answering classifier built by adapting PubMedBERT with LoRA. The repository includes the trained adapter, evaluation results, example inputs, and a Streamlit interface for classifying question-abstract pairs as yes, no, or maybe.
+- **[HeartTrialTwin](https://github.com/akwasianing/HeartTrialTwin)** — Evidence-grounded clinical-trial intelligence with PostgreSQL, Neo4j, semantic/graph retrieval and Streamlit. Demonstrates trial-bound citations, integrity checks, community exploration and reproducible retrieval evaluation. Research prototype, not a validated forecasting system. [Saved-evidence public demo](https://akwasianing.github.io/HeartTrialTwin/).
 
-### [30-Day Hospital Readmission Tracking Tool](https://github.com/akwasianing/redcap-hospital-readmission-tracker)
+- **[Hypertension Alert System for Pregnancy](https://github.com/akwasianing/hypertension-alert-pregnancy)** — Collaborative Python/Streamlit prototype for rule-based alerts, dashboards and workflow simulation using synthetic scenarios. **Third-place oral presentation award, AI for Healthcare, UMKC Hack-A-Roo 2026.**
 
-A privacy-safe healthcare analytics application built around synthetic longitudinal records and a REDCap-style data dictionary. It combines data-collection design, quality dashboards, an educational logistic-regression risk model, and a Streamlit interface while clearly separating demonstration from clinical use.
+- **[Diabetes Guideline RAG](https://github.com/akwasianing/clinical-decision-support-rag-diabetes)** — Source-grounded question answering with Sentence Transformers, ChromaDB, reranking and retrieval/citation evaluation over selected guideline sections.
 
-### [Human-AI Co-Designed Job Search](https://github.com/akwasianing/CS5588-Challenge1-Human-AI-Job-Search)
+- **[PubMedQA LoRA Biomedical Classifier](https://github.com/akwasianing/pubmedqa-lora-biomedical-classifier)** — PubMedBERT adapted with LoRA/PEFT for question–abstract classification; includes a saved adapter, evaluation results and Streamlit inference.
 
-An explainable job-matching application that combines BM25 and SBERT retrieval with coverage-aware scoring, eligibility checks, evidence displays, and human review. The repository includes reproducible data snapshots, tests, validated outputs, screenshots, and a live Streamlit application.
+Healthcare applications are research and educational prototypes, not validated clinical systems. Synthetic results do not establish real-world clinical performance.
 
-## Technical Skills
+### Computational Biology and Biomedical Research
 
-### Programming & Data
+- **[TP53-Associated DNA Damage Response Analysis](https://github.com/akwasianing/tp53-ddr-breast-cancer)** — **In progress:** Python notebooks implement TCGA-BRCA cohort curation, TP53 mutation/hotspot profiling, and DDR pathway-focused gene-panel curation and RNA-seq extraction across 38 genes. Comparative pathway scoring, DepMap integration and vulnerability prioritization remain planned.
 
-Python | SQL | R | Pandas | NumPy | PySpark | PostgreSQL
+## Technical Expertise
 
-### Machine Learning & AI
+- **Programming and databases:** Python | SQL | R | PostgreSQL | Pandas | NumPy
+- **Machine learning and applied AI:** scikit-learn | PyTorch | NLP | RAG | Hugging Face Transformers | Sentence Transformers | LangChain | ChromaDB | LoRA/PEFT | SHAP
+- **Data engineering and statistical analysis:** PySpark | ETL | Data validation | Exploratory analysis | Hypothesis testing | Model evaluation | REDCap
+- **Business intelligence and data visualization:** Power BI | Tableau | Microsoft Excel | Streamlit | Matplotlib | Seaborn
+- **Computational biology and bioinformatics:** TCGA/GDC | Cohort curation | Somatic mutation profiling | RNA-seq data extraction
+- **Biomedical research and quantitative imaging:** Molecular and cell biology | Cancer biology | DNA-damage assays | Fluorescence/confocal microscopy | Single-molecule imaging | GraphPad Prism
 
-scikit-learn | Machine Learning | NLP | RAG | Hugging Face Transformers | Sentence Transformers | ChromaDB | LangChain | SHAP | LoRA/PEFT
+**Development workflow:** Git | GitHub | Jupyter | pytest
 
-### Data Visualization & Business Intelligence
+## Research Contributions & Achievements
 
-Power BI | Tableau | Microsoft Excel | Streamlit | Matplotlib | Seaborn
-
-### Development & Data Tools
-
-Git | GitHub | Jupyter | pytest | REDCap
-
-## 🎓 Education
-
-**M.S. Data Science & Analytics**  
-University of Missouri–Kansas City (UMKC)  
-Expected December 2026
+- **First author, [Stained DNA Dot Detection (SD3)](https://doi.org/10.1016/j.dnarep.2025.103836), *DNA Repair* (2025):** published automated quantitative image-analysis tool for fluorescent features along single stretched DNA molecules.
+- **Peer-reviewed research contributions** in [*Nature Communications*](https://doi.org/10.1038/s41467-018-05805-1), [*Nucleic Acids Research*](https://doi.org/10.1093/nar/gkae1250), [*Cell Reports*](https://doi.org/10.1016/j.celrep.2016.03.011) and [*ACS Chemical Neuroscience*](https://doi.org/10.1021/acschemneuro.4c00461).
+- **Wenner-Gren Foundation Research Grant** recipient.
+- **Scientific mentorship:** supervised M.Sc. and undergraduate researchers in experimental design, data interpretation and scientific communication.
 
 ## Connect
 
-- [GitHub](https://github.com/akwasianing)
+[LinkedIn](https://www.linkedin.com/in/obeda5) | [ORCID](https://orcid.org/0000-0002-4002-2787) | [ResearchGate](https://www.researchgate.net/profile/Obed-Aning-2) | [GitHub](https://github.com/akwasianing)
